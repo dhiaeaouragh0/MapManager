@@ -1,4 +1,4 @@
-# MapManager Plugin for CS2
+# MapManager — CS2 Plugin
 
 A CounterStrikeSharp plugin that automatically loads/unloads plugins and executes commands based on the current map.
 
@@ -8,13 +8,21 @@ A CounterStrikeSharp plugin that automatically loads/unloads plugins and execute
 - Execute commands on every map change
 - Default configuration for all unlisted maps
 
-## Installation
-1. Download `MapManager.dll`
-2. Place it in `/addons/counterstrikesharp/plugins/MapManager/`
-3. Restart the server — the config file is generated automatically
+## Requirements
+- [CounterStrikeSharp](https://docs.cssharp.dev/guides/getting-started/)
 
+## Installation
+1. Download the latest release
+2. Extract and place the `MapManager` folder into: 
+```
+/game/csgo/addons/counterstrikesharp/plugins/
+```
+3. Restart the server
+4. The config file is automatically generated at: 
+```
+/game/csgo/addons/counterstrikesharp/configs/plugins/MapManager/MapManager.json
+```
 ## Configuration
-Config file location: `/addons/counterstrikesharp/configs/plugins/MapManager/MapManager.json`
 
 ```json
 {
@@ -37,26 +45,13 @@ Config file location: `/addons/counterstrikesharp/configs/plugins/MapManager/Map
 }
 ```
 
-### Config options
+### Options
 - **ExecuteOnEveryMap** — Commands executed on every map change
 - **DefaultMap** — Applied to all maps not listed in `Maps`
+- **Maps** — Map-specific config (overrides DefaultMap)
   - **Load** — Plugins to load
   - **Unload** — Plugins to unload
   - **Execute** — Commands to execute
-- **Maps** — Map-specific configurations (overrides DefaultMap)
-
-## Example: Adding a new map
-```json
-"de_dust2": {
-  "Load": ["Weapon_Restrict"],
-  "Unload": ["DisableWeaponsPRG"],
-  "Execute": ["mp_restartgame 1"]
-}
-```
 
 ## Author
-Made by dhiae for OUTER SPACE CS2 Server 🌍
-
-## Requirements
-- CounterStrikeSharp
-- .NET 8
+Made by dhiae 🌍
