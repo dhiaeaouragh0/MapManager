@@ -1,0 +1,12 @@
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\obj\Release\net8.0\MapManager.csproj.AssemblyReference.cache
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\obj\Release\net8.0\MapManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\obj\Release\net8.0\MapManager.AssemblyInfoInputs.cache
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\obj\Release\net8.0\MapManager.AssemblyInfo.cs
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\obj\Release\net8.0\MapManager.csproj.CoreCompileInputs.cache
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\bin\Release\net8.0\MapManager.deps.json
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\bin\Release\net8.0\MapManager.dll
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\bin\Release\net8.0\MapManager.pdb
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\obj\Release\net8.0\MapManager.dll
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\obj\Release\net8.0\refint\MapManager.dll
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\obj\Release\net8.0\MapManager.pdb
+C:\Users\DHIAE\Desktop\cs plugins\MapManager\MapManager\obj\Release\net8.0\ref\MapManager.dll
